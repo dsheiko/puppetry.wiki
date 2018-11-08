@@ -1,3 +1,3 @@
 Welcome to the puppetry wiki!
 
-- [Dev Notes](./Dev Notes)
+- [Dev-Notes](https://github.com/dsheiko/puppetry/wiki/Dev-Notes)
