@@ -1,5 +1,27 @@
 # Dev Notes
 
+## How to run in development mode
+
+```
+# clone the project
+git clone https://github.com/dsheiko/puppetry.git
+cd puppetry
+
+# install dependencies
+npm install
+
+# build JavaScript
+npm run build
+
+# run the app
+npm start
+```
+## Linting
+```
+npm run lint
+npm run test
+```
+
 ## How to add a new browser method / assertion
 
 You can find available methods and assertions:
