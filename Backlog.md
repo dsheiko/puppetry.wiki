@@ -3,6 +3,7 @@
 - enable/disable command/test/group option
 - Drag'n'drop copy  with Ctrl for command/test/group
 - Context menu for command/test/group with edit/delete/clone
+- ? optional comment for commands (user describes what they gonna achieve)
 - finalize Katalon Recorder parser
   - add missing methods
   - modal window "Import Katalon Recorder XML"
