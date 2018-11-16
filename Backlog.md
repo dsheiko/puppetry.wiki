@@ -1,11 +1,11 @@
 # Backlog
 - write E2E tests for Puppetry with http://electronjs.org/spectron and https://github.com/avajs/ava
-- enable/disable command/test/group option
-- Drag'n'drop copy  with Ctrl for command/test/group
-- Context menu for command/test/group with edit/delete/clone
+- Drag'n'drop copy with Ctrl for command/test/group
+- Drag'n'drop copy show "dead-zones" (e.g. when dragging command over test/group)
 - ? optional comment for commands (user describes what they gonna achieve)
+   - can be requested as second line in table row under edit mode
 - finalize Katalon Recorder parser
   - add missing methods
   - modal window "Import Katalon Recorder XML"
 - find out a way to terminate NPM process by click on Cancel button
-- create a promo page
+- ? implement test session recording into a video. the idea is to inject JavaScript with Puppeteer enabling WebRTC recorder pretty much the same way as it is used in Screen Capturer from "Cross-platform Desktop Application Development: Electron, Node, NW.js, and React" book
