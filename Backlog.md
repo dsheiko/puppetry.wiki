@@ -1,4 +1,5 @@
 # Backlog
+- storing project/suites on cloud according to connected services
 - fix snapcraft (`./snap`) configuration to allow cross-platform building automatically
 - missing commands
   - inject cookies (https://pptr.dev/#?product=Puppeteer&version=v1.10.0&show=api-pagesetcookiecookies)
