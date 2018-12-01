@@ -1,5 +1,5 @@
 # Backlog
-- introduce **snippet system **
+- introduce **snippet system**
   - snippet is a JSONSchema like definition for form builder that allows user to create custom commands
   - can be placed in tools/snippets
   - Puppetry will store enable/disable/remove snippet list in JSON file in app directory
