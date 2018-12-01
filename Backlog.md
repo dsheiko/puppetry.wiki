@@ -1,5 +1,10 @@
 # Backlog
-- storing project/suites on cloud according to connected services
+- introduce **snippet system **
+  - snippet is a JSONSchema like definition for form builder that allows user to create custom commands
+  - can be placed in tools/snippets
+  - Puppetry will store enable/disable/remove snippet list in JSON file in app directory
+- introduce **plugin system** like [VS Code](https://code.visualstudio.com/docs/extensions/example-hello-world) 
+- storing project/suites **on cloud** according to connected services
 - fix snapcraft (`./snap`) configuration to allow cross-platform building automatically
 - missing commands
   - inject cookies (https://pptr.dev/#?product=Puppeteer&version=v1.10.0&show=api-pagesetcookiecookies)
