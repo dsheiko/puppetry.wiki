@@ -1,6 +1,10 @@
 # Backlog
+## Issues
+- MacOS copy/paste shotcuts https://github.com/dsheiko/puppetry/issues/2#issuecomment-445114458
+
+## Features
 - refactor FormBuilder for the Snippet System
-  - consider in form param validation (e.g. `./src/component/Schema/Params/Page/screenshot.js` when not all of clip params provided). Meaning, on form submit it validates required params, not with test runner
+  - consider in form param validation (e.g. `./src/component/Schema/Params/Page/screenshot.js` when not all of clip params provided). Meaning, on form submit it validates required params, not with test runner. See also https://github.com/dsheiko/puppetry/issues/8
 - introduce **snippet system**
   - snippet is a JSONSchema like definition for form builder that allows user to create custom commands
   - can be placed in tools/snippets
