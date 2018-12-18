@@ -1,6 +1,4 @@
 # Backlog
-## Issues
-- MacOS copy/paste shotcuts https://github.com/dsheiko/puppetry/issues/2#issuecomment-445114458
 
 ## Features
 - refactor FormBuilder for the Snippet System
@@ -14,13 +12,12 @@
 - fix snapcraft (`./snap`) configuration to allow cross-platform building automatically
 - missing commands
   - inject cookies (https://pptr.dev/#?product=Puppeteer&version=v1.10.0&show=api-pagesetcookiecookies)
-  - inject JavaScript
   - waitForResponse
 - provides command modals with tip blocks for non-developers
   - with e.g. list of most popular for testing HTMLElements 
   - may include tools like select element, select property/attribute from the dependent list
   - may include tools like color Hex to RGB convertor 
-- write E2E tests for Puppetry with http://electronjs.org/spectron and https://github.com/avajs/ava
+- improve E2E tests coverage for Puppetry 
 - Drag'n'drop copy with Ctrl for command/test/group
 - Drag'n'drop copy show "dead-zones" (e.g. when dragging command over test/group)
 - ? optional comment for commands (user describes what they gonna achieve)
