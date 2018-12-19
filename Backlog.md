@@ -1,5 +1,10 @@
 # Backlog
 
+## Fixes
+- adjust UI according to the proposal by @teixeira19 (see here https://github.com/dsheiko/puppetry/issues/9)
+- Add suite/add test - a faster way to activate (probably keyboard shortcut) 
+- Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
+
 ## Features
 - refactor FormBuilder for the Snippet System
   - consider in form param validation (e.g. `./src/component/Schema/Params/Page/screenshot.js` when not all of clip params provided). Meaning, on form submit it validates required params, not with test runner. See also https://github.com/dsheiko/puppetry/issues/8
