@@ -11,6 +11,7 @@
 ## Features
 - refactor FormBuilder for the Snippet System
   - consider in form param validation (e.g. `./src/component/Schema/Params/Page/screenshot.js` when not all of clip params provided). Meaning, on form submit it validates required params, not with test runner. See also https://github.com/dsheiko/puppetry/issues/8
+- reconsider setup/teardown login as of https://github.com/dsheiko/puppetry/issues/10
 - introduce **snippet system**
   - snippet is a JSONSchema like definition for form builder that allows user to create custom commands
   - can be placed in tools/snippets
