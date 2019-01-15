@@ -1,12 +1,13 @@
 # Backlog
 
 ## Fixes
-- adjust UI according to the proposal by @teixeira19 (see here https://github.com/dsheiko/puppetry/issues/9)
-- add to Test Project/Export Project modals optional field BASEURL, possibility to use that a variable in page.goto("{{baseurl}}/path") 
-- "Last visited projects" as a manageable list goes both in Open Project modal and Info
-- Info screen gets Welcome header (do not look like error)
-- Add suite/add test - a faster way to activate (probably keyboard shortcut) 
-- Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
+- :rotating_light: adjust UI according to the proposal by @teixeira19 (see here https://github.com/dsheiko/puppetry/issues/9)
+- :rotating_light: "New project" automatically creates a new suite
+- :rotating_light: add to Test Project/Export Project modals optional field BASEURL, possibility to use that a variable in page.goto("{{baseurl}}/path") 
+- :two: "Last visited projects" as a manageable list goes both in Open Project modal and Info
+- :two: Info screen gets Welcome header (do not look like error)
+- :three: Add suite/add test - a faster way to activate (probably keyboard shortcut) 
+- :three: Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
 
 ## Features
 - refactor FormBuilder for the Snippet System
