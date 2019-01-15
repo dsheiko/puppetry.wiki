@@ -7,7 +7,7 @@
 - Info screen gets Welcome header (do not look like error)
 - Add suite/add test - a faster way to activate (probably keyboard shortcut) 
 - Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
-- Copy/paste or cloning with Drag&Drop on target/test group/test/
+- Copy/paste or cloning with Drag&Drop on target/test group/test/ (https://github.com/dsheiko/puppetry/issues/12)
 
 ## Features
 - refactor FormBuilder for the Snippet System
