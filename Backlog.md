@@ -7,7 +7,6 @@
 - Info screen gets Welcome header (do not look like error)
 - Add suite/add test - a faster way to activate (probably keyboard shortcut) 
 - Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
-- Copy/paste or cloning with Drag&Drop on target/test group/test/ (https://github.com/dsheiko/puppetry/issues/12)
 
 ## Features
 - refactor FormBuilder for the Snippet System
@@ -29,7 +28,7 @@
   - may include tools like select element, select property/attribute from the dependent list
   - may include tools like color Hex to RGB convertor 
 - improve E2E tests coverage for Puppetry 
-- Drag'n'drop copy with Ctrl for command/test/group
+- Copy/paste or/and Drag'n'drop copy with Ctrl for command/test/group (https://github.com/dsheiko/puppetry/issues/12)
 - Drag'n'drop copy show "dead-zones" (e.g. when dragging command over test/group)
 - ? optional comment for commands (user describes what they gonna achieve)
    - can be requested as second line in table row under edit mode
