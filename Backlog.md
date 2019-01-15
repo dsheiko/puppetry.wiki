@@ -7,11 +7,13 @@
 - Info screen gets Welcome header (do not look like error)
 - Add suite/add test - a faster way to activate (probably keyboard shortcut) 
 - Expand row - a faster way to activate (probably Row prop `expandRowByClick` with taking care of Edit/Delete/Save - actually e.stopPropagation works, but not with Confirm delete)
+- Copy/paste or cloning with Drag&Drop on target/test group/test/
 
 ## Features
 - refactor FormBuilder for the Snippet System
   - consider in form param validation (e.g. `./src/component/Schema/Params/Page/screenshot.js` when not all of clip params provided). Meaning, on form submit it validates required params, not with test runner. See also https://github.com/dsheiko/puppetry/issues/8
 - reconsider setup/teardown login as of https://github.com/dsheiko/puppetry/issues/10
+- command sequences by references? https://github.com/dsheiko/puppetry/issues/11
 - introduce **snippet system**
   - snippet is a JSONSchema like definition for form builder that allows user to create custom commands
   - can be placed in tools/snippets
