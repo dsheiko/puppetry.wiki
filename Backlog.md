@@ -40,4 +40,4 @@
 
 ## Ideas
 - study https://github.com/checkly/puppeteer-recorder for how heard it's to create a similar recorder saving in Puppetry format 
-- we can also create animated GIF or video reports (see https://github.com/anishkny/webgif)
+- we can also create animated GIF reports (see https://github.com/anishkny/webgif), or rather video by using https://electronjs.org/docs/api/desktop-capturer
