@@ -38,3 +38,6 @@
   - modal window "Import Katalon Recorder XML"
 - :two: find out a way to terminate NPM process by click on Cancel button
 
+## Ideas
+- study https://github.com/checkly/puppeteer-recorder for how heard it's to create a similar recorder saving in Puppetry format 
+- we can also create animated GIF or video reports (see https://github.com/anishkny/webgif)
