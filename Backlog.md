@@ -39,5 +39,16 @@
 - :two: find out a way to terminate NPM process by click on Cancel button
 
 ## Ideas
+- recorder can theoretically included into Puppetry
+  - add to `New Suite` dialog a button Record (Generate suite by recording)
+  - by clicking the button Puppetry opens a new window with the provided start URL
+  - window reminds browser, location input, select like DevTools emulate 
+  - Puppetry injects in WebView capturing JavaScript 
+     - delegate trick to catch all the click event within body
+     - `addEventListener("input", ..)` on all available inputs (observe DOM updates, resubscribe) 
+     - `addEventListener("focus/blur", ..)` on all available inputs (observe DOM updates, resubscribe) 
+     - setInterval/debounce to capture cursor position
+     - setInterval/debounce to capture scrollLeft, scrollTop (all scrollable elements)
+     - `addEventListener("size", ..)` 
 - study https://github.com/checkly/puppeteer-recorder for how heard it's to create a similar recorder saving in Puppetry format 
 - we can also create animated GIF reports (see https://github.com/anishkny/webgif), or rather video by using https://electronjs.org/docs/api/desktop-capturer
