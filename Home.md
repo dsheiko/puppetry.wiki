@@ -1,4 +1,4 @@
 Welcome to the puppetry wiki!
 
 - [Backlog](https://github.com/dsheiko/puppetry/projects)
-- [Dev-Notes](https://github.com/dsheiko/puppetry/wiki/Dev-Notes)
+- [How to run Puppetry in development mode](https://github.com/dsheiko/puppetry/wiki/How-to-run-Puppetry-in-development-mode)
