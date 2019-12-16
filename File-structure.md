@@ -36,34 +36,51 @@ app
     └── smalltalk        - Smalltalk (http://github.com/coderaiser/smalltalk) custom build
 ```
 
-## Electron renderer process
+## Electron Renderer Process
 ```
 src
-├── action
+├── action                                 - Redux actions
 │   └── helpers
 ├── component
+│   ├── AbstractComponent.jsx              - Base class for components 
+│   ├── AbstractForm.jsx                   - Base class for forms (powered by https://ant.design/components/form/)
+│   ├── AbstractPureComponent.jsx          - Base class for pure components 
+│   ├── AppLayout.jsx                      - here registered modals
+│   ├── ErrorBoundary.jsx                  - global ErrorBoundary component
 │   ├── AppLayout
-│   │   ├── Main
+│   │   ├── Main                           - main suite view (targets/test cases/suite settings)  
 │   │   │   ├── EditableCell
 │   │   │   └── GroupTable
 │   │   │       └── TestTable
 │   │   │           └── CommandTable
-│   │   │               └── Params
-│   │   ├── Project
+│   │   │               └── Params         - here ParamsFormBuilder.jsx to build params form by JSON-shema
+│   │   ├── Project                        - Project panel
 │   │   │   ├── Git
 │   │   │   ├── Targets
 │   │   │   └── Variables
-│   │   ├── Settings
+│   │   ├── Settings                       - Settings panel  
 │   │   │   └── General
-│   │   ├── Sider
+│   │   ├── Sider                          - Side bar 
 │   │   │   ├── MainMenu
 │   │   │   └── ProjectExplorer
 │   │   └── TestReport
 │   ├── Global
-│   ├── Modal
+│   │   ├── BrowseDirectory.jsx            - component to pick a directory
+│   │   ├── BrowseFile.jsx                 - component to pick a file
+│   │   ├── CheckoutMaster.jsx
+│   │   ├── If.jsx                         - React conditions  
+│   │   ├── InstantModal.jsx               - light-weight modal
+│   │   ├── LearnMore.jsx                  - facade: learn more link 
+│   │   ├── Link.jsx
+│   │   ├── LoadingTip.jsx                 - shows tips on loading screens  
+│   │   ├── Markdown.jsx                   - Markdown to JSX
+│   │   ├── Message.js                     - facade: message based on https://ant.design/components/message
+│   │   ├── SelectEnv.jsx                  - reusable Select Environment 
+│   │   └── Tooltip.jsx                    - facade: tooltip
+│   ├── Modal                              - all the modals
 │   │   ├── ExportProjectModal
 │   │   └── TestReportModal
-│   └── Schema
+│   └── Schema                             - content of method forms
 │       ├── Assert
 │       ├── Jest
 │       └── Params
@@ -71,22 +88,22 @@ src
 │           └── Page
 ├── container
 ├── __e2e__
-│   ├── lib
-│   ├── screenshots
-│   │   ├── first-launch
-│   │   └── new-project
-│   └── specs
 ├── error
-├── interface
+├── interface                               - contracts (https://github.com/dsheiko/bycontract)
 ├── reducer
 │   ├── helpers
 │   ├── project
 │   └── suite
 ├── selector
-├── service
+├── service                                - services/utils 
+│   ├── assert.js                          - resolve assertions 
+│   ├── io.js                              - any IO related operations
+│   ├── TestGenerator.js                   - generates Jest code
+│   ├── ExpressionParser.js                - parses template expressions
+│   ├── ..
 │   └── Export
 ├── __tests__
 └── vendor
-    └── puppeteer
+    └── puppeteer                          - Puppeteer device descriptors (in recorder view)
 
 ```
