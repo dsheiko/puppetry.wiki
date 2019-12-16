@@ -1,5 +1,21 @@
+## Top level
 
-# Electron Main Process 
+```
+.
+├── app               - Electron main process 
+├── dist              - app distribution packages
+├── docs              - puppetry.app site
+├── examples          - Gmail bridge example
+├── jest-pkg          - Jest project artifacts
+├── node_modules      - NPM modules
+├── project-demo      - Demo project
+├── project-test      - Project to test all methods
+├── screenshots       - Screenshots made with Ctrl-Shift-Alt-4
+└── src               - Electron main process 
+```
+
+
+## Electron Main Process 
 ```
 app
 ├── assets               - app CSS and images
