@@ -107,3 +107,27 @@ src
     └── puppeteer                          - Puppeteer device descriptors (in recorder view)
 
 ```
+
+## Jest project
+```
+jest-pkg/
+├── lib
+│   ├── bootstrap
+│   │   ├── cssRegression.js             - CSS-regression testing helpers
+│   │   └── extendJest.js                - extends Jest with custom assertions (expect methods)
+│   ├── bootstrap.js
+│   ├── BrowserSession
+│   │   ├── extend.js                    - extends browser session (puppeteer) with helper methods
+│   │   └── targetMethods.js             - extends browser session (puppeteer) with elementHandler mehtods
+│   ├── BrowserSession.js
+│   ├── fix-return-warning.js
+│   ├── GaTracking                       - GA tracking testing methods  
+│   │   ├── helpers.js
+│   │   └── UaBeacon.js
+│   ├── helpers.js                       - utils 
+│   └── interactive-mode                 - addon for interactive mode
+│       ├── toolbox.css
+│       └── toolbox.js
+└── package.json
+
+```
