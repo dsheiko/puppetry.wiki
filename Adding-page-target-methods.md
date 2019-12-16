@@ -1,19 +1,36 @@
+In order to add a new method one has to describe the parameter form in `./src/component/Schema/Params/Element/` or `./src/component/Schema/Params/Page/` using JSON-schema described below and include this module in `./src/component/Schema/schema.jsx`
+
+## JSON Schema
+
 ```js
-const schema = {
-  validate: validateFn,
+export default {
+  template: ( command ) => {}, 
+  toLabel: ( command ) => `..`,
+  toGherkin: ( command ) => `..`,
+  commonly: "...",
+  description: `..`,
+
+  validate?: validateFn,
   params: [
     {
-      legend: "Section legend",
-      description: "Section description",
-      tooltip: "Section tooltip",
-
-      rows: [ ROW, ROW ]
+      legend?: "Section legend",
+      description?: "Section description",
+      tooltip?: "Section tooltip",
+      span?: {}
+      fields: [ FIELD, FIELD ]
     }
   ]
 }
 ```
 
 Where
+- `template` is callbale that translates the command data into Jest JavaScript
+-  `toLabel` - callback to render list labels for Declarative mode
+-  `toGherkin` - callback to render list labels for Gherkin mode
+-  `commonly` - method description in the select
+-  `description` - method description on the top of the form
+
+
 - `validateFn` is a function that accepts form values and return either error message or null. e.g.
 ```js
  validate: ( values ) => {
@@ -23,31 +40,29 @@ Where
     return null;
   }
 ```
-- ROW is object literal describing form row:
-```js
-{
-  description: "Row description written using markdown",
-  fields: [
-    FIELD, FILED
-  ]
-}
-```
+
 - `FIELD` is object literal describing form field:
 ```js
 {
-  span: 6, // (optional) how many fractions to span (1-24)
+  span: { 
+        wrapperCol: {
+          span: 21,
+          offset: 0
+        }
+      }, // (optional) alternative layout with fractions to span (1-24)
   name: "params.foo", // (required) name prefixed with namespace
   label: "Foo",  // (required) field label 
   control: INPUT, // (required) control type, one of TEXTAREA, RADIO_GROUP, INPUT, INPUT_NUMBER, CHECKBOX, SELECT  
   tooltip: "Foo tooltip", // (optional) appends label with info icon, showing the provided test on hover
   placeholder: "foo placeholder", // (optional) text of the placeholder
-  rules: [] // (optional) validation rules and trnsforms as described at https://ant.design/components/alert/#Validation-Rules 
+  template: false, // set true if field supports template expressions
+  rules: [] // (optional) validation rules and transforms as described at https://ant.design/components/alert/#Validation-Rules 
 }
 ```
 
 Field examples:
 
-## INPUT
+## INPUT / INPUT_NUMBER
 ```js
 { 
   name: "params.url",
@@ -110,5 +125,20 @@ or
   name: "params.textarea",
   control: TEXTAREA,
   label: "Textarea"
+}
+```
+
+## FILE
+```js
+{
+   name: "params.bodyPath",
+   control: FILE,
+   optional: true,   // extends BrowserFile component with reset button
+   label: "...or JSON file",
+   tooltip: "",
+   placeholder: "",
+   rules: [{
+      message: "Select a file path to seed the body"
+   }]
 }
 ```
