@@ -35,3 +35,58 @@ app
 └── vendor
     └── smalltalk        - Smalltalk (http://github.com/coderaiser/smalltalk) custom build
 ```
+
+## Electron renderer process
+```
+src
+├── action
+│   └── helpers
+├── component
+│   ├── AppLayout
+│   │   ├── Main
+│   │   │   ├── EditableCell
+│   │   │   └── GroupTable
+│   │   │       └── TestTable
+│   │   │           └── CommandTable
+│   │   │               └── Params
+│   │   ├── Project
+│   │   │   ├── Git
+│   │   │   ├── Targets
+│   │   │   └── Variables
+│   │   ├── Settings
+│   │   │   └── General
+│   │   ├── Sider
+│   │   │   ├── MainMenu
+│   │   │   └── ProjectExplorer
+│   │   └── TestReport
+│   ├── Global
+│   ├── Modal
+│   │   ├── ExportProjectModal
+│   │   └── TestReportModal
+│   └── Schema
+│       ├── Assert
+│       ├── Jest
+│       └── Params
+│           ├── Element
+│           └── Page
+├── container
+├── __e2e__
+│   ├── lib
+│   ├── screenshots
+│   │   ├── first-launch
+│   │   └── new-project
+│   └── specs
+├── error
+├── interface
+├── reducer
+│   ├── helpers
+│   ├── project
+│   └── suite
+├── selector
+├── service
+│   └── Export
+├── __tests__
+└── vendor
+    └── puppeteer
+
+```
