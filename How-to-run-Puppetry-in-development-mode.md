@@ -1,6 +1,4 @@
-# Dev Notes
-
-## How to run in development mode
+# How to run Puppetry in development mode
 
 ```
 # clone the project
